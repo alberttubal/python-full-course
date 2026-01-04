@@ -1,0 +1,20 @@
+# Ensure text files use LF in the repo and are normalized on checkout
+* text=auto
+
+# Force Python files to be normalized to LF
+*.py text eol=lf
+
+# Ensure common text files are normalized
+*.md text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.zip binary
+*.exe binary
